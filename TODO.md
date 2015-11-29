@@ -1,0 +1,11 @@
+# TODO
+
+- [ ] Switching between Debug/Release does not update the symbols available in the text editor.
+- [ ] Handle x86 and x64 versions of CoreCLR when the execution target is changed to CoreCLR.
+- [ ] Switching to CoreCLR on Mac/Linux does not change which DNX framework is used to run the app.
+- [ ] [Roslyn] Text editor parser errors when CoreCLR selected.
+- [ ] Support for wrapping file assembly references.
+- [ ] Support for automatically downloading DNX if it is missing.
+- [ ] Double clicking the Dependencies folder should open the NuGet dialog.
+- [ ] Changes made to runtime in global.json not being handled.
+- [ ] project.json formatting does not match Visual Studio.
