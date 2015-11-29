@@ -9,3 +9,4 @@
 - [ ] Double clicking the Dependencies folder should open the NuGet dialog.
 - [ ] Changes made to runtime in global.json not being handled.
 - [ ] project.json formatting does not match Visual Studio.
+- [ ] Changing execution target does not update all open projects only currently selected project.
