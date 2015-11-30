@@ -10,3 +10,4 @@
 - [ ] Changes made to runtime in global.json not being handled.
 - [ ] project.json formatting does not match Visual Studio.
 - [x] Changing execution target does not update all open projects only currently selected project.
+- [ ] References missing in lib project when execution target changed.
