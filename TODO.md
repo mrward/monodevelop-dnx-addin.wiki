@@ -11,3 +11,4 @@
 - [ ] project.json formatting does not match Visual Studio.
 - [x] Changing execution target does not update all open projects only currently selected project.
 - [x] References missing in lib project when execution target changed.
+- [ ] Switch framework context in the text editor now via the execution target.
