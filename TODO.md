@@ -6,7 +6,7 @@
 - [ ] [Roslyn] Text editor parser errors when CoreCLR selected.
 - [ ] Support for wrapping file assembly references.
 - [ ] Support for automatically downloading DNX if it is missing.
-- [ ] Double clicking the Dependencies folder should open the NuGet dialog.
+- [x] Double clicking the Dependencies folder should open the NuGet dialog.
 - [ ] Changes made to runtime in global.json not being handled.
 - [ ] project.json formatting does not match Visual Studio.
-- [ ] Changing execution target does not update all open projects only currently selected project.
+- [x] Changing execution target does not update all open projects only currently selected project.
